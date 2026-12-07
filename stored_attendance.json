@@ -3,18 +3,18 @@
     {
       "sno": "1",
       "subject": "Internship & Project Work",
-      "held": 24,
-      "present": 21,
-      "percentage": "87.5%"
+      "held": 27,
+      "present": 24,
+      "percentage": "88.9%"
     },
     {
       "sno": "2",
       "subject": "Technical Training",
-      "held": 6,
-      "present": 3,
-      "percentage": "50.0%"
+      "held": 9,
+      "present": 6,
+      "percentage": "66.7%"
     }
   ],
-  "overall_percentage": "80 %",
-  "timestamp": "07/12/2026 10:08"
+  "overall_percentage": "83.33 %",
+  "timestamp": "07/12/2026 23:58"
 }
